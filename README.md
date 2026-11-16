@@ -4,10 +4,10 @@ This repository contains the source code and benchmarks needed to reproduce the 
 FLAX is built on top of [NVMeVirt](https://github.com/snu-csl/nvmevirt/) and uses [ForestDB-Bench](https://github.com/ForestDB-KVStore/forestdb-bench) for evaluation.
 
 FLAX consists of four major components:
-- **CSD-Virt** — A standard-compliant NVMe CSD emulator that supports FLAX
-- **Modified Linux kernel** (version 6.0.10)
-- **Modified RocksDB** with compaction and GET offloading
-- **Modified ForestDB-Bench** for running benchmarks
+- **CSD-Virt (src)** — A standard-compliant NVMe CSD emulator that supports FLAX
+- **Modified Linux kernel (linux)** (version 6.0.10)
+- **Modified RocksDB (rocksdb)** with compaction and GET offloading
+- **Modified ForestDB-Bench(bench)** for running benchmarks
 
 ## System Requirements
 FLAX requires three hardware features:
