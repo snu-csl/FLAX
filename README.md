@@ -5,7 +5,7 @@ FLAX is built on top of [NVMeVirt](https://github.com/snu-csl/nvmevirt/) and use
 
 FLAX consists of four major components:
 - **CSD-Virt (src)** — A standard-compliant NVMe CSD emulator that supports FLAX
-- **Modified Linux kernel (linux)** (version 6.0.10)
+- **Modified Linux kernel (linux)** version 6.0.10
 - **Modified RocksDB (rocksdb)** with compaction and GET offloading
 - **Modified ForestDB-Bench(bench)** for running benchmarks
 
