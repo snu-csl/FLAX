@@ -1,13 +1,13 @@
 # Flash-Level Asynchronous Execution for In-Storage LSM-Tree Operations (FLAX)
-This repository contains the source code and benchmarks needed to reproduce the key results in the FLAX paper.
+FLAX is a computational storage architecture that tracks fine-grained data dependencies inside the device, so that data transfers and in-storage computation overlap asynchronously. This repository contains the source code and benchmarks needed to reproduce the key results of our FAST '27 paper.
 
 FLAX is built on top of [NVMeVirt](https://github.com/snu-csl/nvmevirt/) and uses [ForestDB-Bench](https://github.com/ForestDB-KVStore/forestdb-bench) for evaluation.
 
 FLAX consists of four major components:
-- **CSD-Virt (src)** — A standard-compliant NVMe CSD emulator that supports FLAX
-- **Modified Linux kernel (linux)** version 6.0.10
-- **Modified RocksDB (rocksdb)** with compaction and GET offloading
-- **Modified ForestDB-Bench(bench)** for running benchmarks
+- **CSD-Virt (src)**: a standard-compliant NVMe CSD emulator that supports FLAX, built on top of [NVMeVirt](https://github.com/snu-csl/nvmevirt/)
+- **Linux kernel (linux)**: a modified kernel version 6.0.10
+- **RocksDB (rocksdb)**: a modified version of [RocksDB](https://github.com/meta/rocksdb) to offload compaction and GET to the CSD
+- **ForestDB-Bench(bench)**: a modified version of [ForestDB-Bench](https://github.com/ForestDB-KVStore/forestdb-bench) for running the benchmarks
 
 ## System Requirements
 FLAX requires three hardware features:
