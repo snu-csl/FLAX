@@ -208,3 +208,16 @@ $ ./ycsb_driver.sh compaction-only 4096
 $ ./ycsb_driver.sh read-only 4096
 $ ./ycsb_driver.sh flax 4096
 ```
+
+## License
+
+FLAX is offered under the terms of the GNU General Public License version 2
+as published by the Free Software Foundation. More information about this
+license can be found [here](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html).
+
+Priority queue implementation [`src/pqueue/`](src/pqueue/) is offered under
+the terms of the BSD 2-clause license (GPL-compatible).
+(Copyright (c) 2014, Volkan Yazıcı <volkan.yazici@gmail.com>. All rights reserved.)
+
+The submodules (`linux/`, `rocksdb/`, `bench/`) are distributed under the
+licenses of their respective upstream projects.
